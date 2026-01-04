@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Ink Studio",
+  "description": "Gemini Ink Studio",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
